@@ -18,6 +18,7 @@ package-lock.json
 .cursor
 .claude/
 .cache
+.scout/
 public
 cypress/videos
 cypress/screenshots
